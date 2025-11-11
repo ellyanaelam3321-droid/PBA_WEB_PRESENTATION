@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🎥 MOVIES IN CINEMA 🎥</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles/styles.css"/>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Navigation bar -->
+  <nav id="navigationBar" class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container-fluid px-3">
+      <a class="navbar-brand" href="index.html" >Boboiboy The Movie</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active"
+               data-bs-toggle="popover"
+               data-bs-placement="bottom"
+               title="Boboiboy The Movie 🎬"
+               data-bs-content="An action-packed animated adventure where BoBoiBoy and friends must rescue Ochobot from alien treasure hunters known as The Tengkotak.">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="synopsis.html">Synopsis</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+              The cast
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="maincast.html">Main Cast</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="sidecast.html">Side Cast</a></li>
+            </ul>
+          </li>
+          <div>
+            <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#contactModal">
+              📩 Contact Us
+            </button>
+          </div>
+          <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                  <h5 class="modal-title" id="contactModalLabel">📬 Contact Us</h5>
+                  <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                  <form id="contactForm" onsubmit="return validateForm()">
+                    <div class="mb-3">
+                      <label for="name" class="form-label">Full Name</label>
+                      <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="email" class="form-label">Email address</label>
+                      <input type="email" class="form-control" id="email" placeholder="example@gmail.com" required>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="message" class="form-label">Message</label>
+                      <textarea class="form-control" id="message" rows="3" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <div class="form-check mb-3">
+                      <input class="form-check-input" type="checkbox" id="consent" required>
+                      <label class="form-check-label" for="consent">
+                        I agree to the ethical and privacy policy regarding my submitted information.
+                      </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-danger w-100">Send Message</button>
+                  </form>
+                </div>
+
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- Carousel -->
+  <div class="container my-4"> <!-- Make carousel more inner -->
+    <div id="carouselExampleIndicators" class="carousel slide mx-auto" style="max-width: 1200px;" data-bs-ride="carousel">
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <!-- First video -->
+        <div class="carousel-item active" data-bs-interval="30000">
+          <video autoplay muted playsinline controls width="100%">
+            <source src="video/movie.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      <!-- Image -->
+      <div class="carousel-item">
+        <img 
+          src="images/Boboiboy Poster 1.jpg" 
+          class="d-block w-100 img-fluid"  
+          alt="Poster" 
+          style="height: auto; max-height: 80vh; object-fit: cover;"
+        >
+        <div 
+          class="position-absolute bottom-0 start-0 text-white p-3 w-100" 
+          style="background: rgba(0, 0, 0, 0.6); font-size: clamp(12px, 2.5vw, 16px);"
+        >
+          <h4 class="fw-bold" style="font-size: clamp(16px, 4vw, 22px);">Boboiboy The Movie</h4>
+          <p class="mb-1" style="font-size: clamp(12px, 3vw, 15px); line-height: 1.4;">
+            A group of alien treasure hunters named 
+            <i><b>The Tengkotak</b></i> has arrived on Earth and kidnapped 
+            <b>Ochobot</b> <i>(Mohd Fathi b Diaz)</i> in order to use him to locate an ancient and powerful Sfera Kuasa hiding on Earth. 
+            <b>BoBoiBoy</b> <i>(Nur Fathiah bt Diaz)</i> and his <b>super friends</b> must now race against time to save Ochobot and uncover the secrets behind the Sfera Kuasa. 
+            Their journey will take them on an adventure filled with action, comedy, and beautiful locales.
+          </p>
+          <small>2019 • Animation</small>
+        </div>
+      </div>
+    </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Section buttons -->
+  <div class="container my-3">
+    <div class="row g-2">
+      <div class="col-12 col-md-4">
+        <div class="p-3 bg-danger text-white text-center hover-box w-100"
+             onclick="showContent('about')"
+             data-bs-toggle="tooltip"
+             data-bs-placement="top"
+             title="View the director, cast, and production details of BoBoiBoy The Movie 🎬">
+          About The Movie 🎬
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="p-3 bg-danger text-white text-center hover-box w-100"
+             onclick="showContent('cinema')"
+             data-bs-toggle="tooltip"
+             data-bs-placement="top"
+             title="Find out where and when BoBoiBoy The Movie is showing in cinemas 🎥">
+          In Cinema 🎥
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="p-3 bg-danger text-white text-center hover-box w-100"
+             onclick="showContent('rating')"
+             data-bs-toggle="tooltip"
+             data-bs-placement="top"
+             title="Check out the movie ratings and audience reviews ⭐">
+          Rating ⭐
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Content sections -->
+  <div class="container my-3">
+    <div class="row g-2">
+      <!-- About -->
+      <div class="col content-box" id="about">
+        <div class="p-3 bg-white text-center">
+          <div class="row mt-3" id="aboutContent"></div>
+        </div>
+      </div>
+
+      <!-- Cinema -->
+      <div class="col content-box" id="cinema" style="display:none;">
+        <div class="p-3 bg-banger text-center">
+          <h3>🎬 Now Showing in Cinemas!</h3>
+          <h2><u>Boboiboy The Movie</u></h2>
+          <div class="row mt-3">
+            <div class="col-md-6">
+              <p>📅 <b>Release Date:</b> 28 August 2025 (In cinema)</p>
+              <p>⏱️ <b>Running Time:</b> 1 hr 41 mins</p>
+              <p>🎞️ <b>Genre:</b> Animation</p>
+            </div>
+            <div class="col-md-6">
+              <p>🗣️ <b>Spoken Language:</b> BM</p>
+              <p>💬 <b>Subtitles:</b> ENG</p>
+              <p>🎟️ <b>Classification:</b> U</p>
+            </div>
+          </div>
+          <h2><b>Director</b></h2>
+          <p>Nizam Abdul Razak</p>
+          <h2><b>Cast</b></h2>
+          <p>Nur Fathiah Diaz, Anas Abdul Aziz, Dzubir Mohamed Zakaria</p>
+          <h2><b>Synopsis</b></h2>
+          <p>Boboiboy and his super friends are off to another adventure against time to save Ochobot, who has been kidnapped by a group of alien treasure hunters called <i>The Tengkotak</i> that wants to use him to search for an ancient <b>"Power Sphere"</b>. Along the journey, Boboiboy and his friends uncover the truth behind the sphere and the secrets it possesses.</p>
+          <h2><b><a href="https://epaymentwebapp.gsc.com.my/showtime-by-movies/5484/%28rerun%29boboiboy-the-movie" target="_blank" style="text-decoration: none; color: red;">🎟️ Check your nearest cinema for showtimes</a></b></h2>
+        </div>
+      </div>
+
+      <!-- Rating -->
+      <div class="col content-box" id="rating" style="display:none;">
+        <div class="p-3 bg-banger text-center">
+          <p>⭐ 4.8/5 IMDb</p>
+          <p>⭐⭐⭐⭐⭐ Audience Rating</p>
+          <p class="d-flex flex-column">
+            <img src="images/Review1.png" alt="Review 1" class="img-fluid review-img mb-2">
+            <img src="images/Review2.png" alt="Review 2" class="img-fluid review-img mb-2">
+            <img src="images/Review3.png" alt="Review 3" class="img-fluid review-img mb-2">
+          </p>
+          <p><a href="https://letterboxd.com/film/boboiboy-the-movie/" style="text-decoration: none; color: red;">📈 More Reviews</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--SCRIPT-->
+  <script>
+
+    function showContent(id) {
+      const target = $("#" + id);
+      $(".content-box").not(target).slideUp(0);
+      if (target.is(":visible")) return;
+      target.slideDown(400);
+    }
+
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'))
+      popoverTriggerList.map(function (popoverTriggerEl) {
+        return new bootstrap.Popover(popoverTriggerEl)
+      });
+    });
+
+    function validateForm(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const consent = document.getElementById("consent").checked;
+
+      showPopup("✅ Your message has been successfully sent!", "success");
+
+      setTimeout(() => {
+        document.getElementById("contactForm").reset();
+        const modal = bootstrap.Modal.getInstance(document.getElementById("contactModal"));
+        modal.hide();
+      }, 2000);
+
+      return true;
+    }
+
+    function showPopup(message, type) {
+      const alertBox = document.createElement("div");
+      alertBox.className = `alert alert-${type} text-center mt-3`;
+      alertBox.textContent = message;
+
+      const form = document.getElementById("contactForm");
+      form.parentNode.insertBefore(alertBox, form.nextSibling);
+
+      setTimeout(() => {
+        alertBox.remove();
+      }, 2500);
+    }
+
+    document.getElementById("contactForm").addEventListener("submit", validateForm);
+
+    const aboutMovie = {
+      director: "Nizam Razak",
+      writers: ["Nizam Razak", "Anas Abdul Aziz"],
+      basedOn: "BoBoiBoy by Nizam Razak",
+      cast: [
+              "Nur Fathiah Diaz",
+              "Anas Abdul Aziz",
+              "Dzubir Mohamed Zakaria",
+              "Wong Wai Kay",
+              "Azman Zulkiply",
+              "Nur Sarah Alisya",
+              "Yap Ee Jean"
+            ],
+      music: "Yuri Wong",
+      production: "Animonsta Studios",
+      distributed: "Primeworks Studio",
+      releaseDate: "3 March 2016",
+      runningTime: "100 minutes",
+      country: "Malaysia",
+      language: "Malay",
+      budget: "RM5 million",
+      boxOffice: "RM20 million (Asia Region)"
+    };
+
+    const aboutContainer = document.getElementById("aboutContent");
+
+    let leftColumn = `
+      <div class="col-md-6">
+        <p><b>🎥 Directed by:</b> ${aboutMovie.director}</p>
+        <p><b>✍ Written by:</b></p>
+    `;
+
+    for (let i = 0; i < aboutMovie.writers.length; i++) {
+      leftColumn += `<p><b>${i + 1}.</b> ${aboutMovie.writers[i]}</p>`;
+    }
+
+    leftColumn += `<p><b>Based on <i>${aboutMovie.basedOn}</i></b></p>`;
+    leftColumn += `<p><b>🤩 Starring</b></p>`;
+
+    for (let i = 0; i < aboutMovie.cast.length; i++) {
+      leftColumn += `<p><b>${i + 1}.</b> ${aboutMovie.cast[i]}</p>`;
+    }
+
+    leftColumn += `</div>`;
+
+    let rightColumn = `
+      <div class="col-md-6">
+        <p><b>🎵 Music by:</b> ${aboutMovie.music}</p>
+        <p><b>🌟 Production:</b> ${aboutMovie.production}</p>
+        <p><b>📦 Distributed by:</b> ${aboutMovie.distributed}</p>
+        <p><b>📅 Release date:</b> ${aboutMovie.releaseDate}</p>
+        <p><b>⏳ Running time:</b> ${aboutMovie.runningTime}</p>
+        <p><b>🎌 Country:</b> ${aboutMovie.country}</p>
+        <p><b>🗣️ Language:</b> ${aboutMovie.language}</p>
+        <p><b>💶 Budget:</b> ${aboutMovie.budget}</p>
+        <p><b>💶 Box office:</b> ${aboutMovie.boxOffice}</p>
+      </div>
+    `;
+
+    aboutContainer.innerHTML = leftColumn + rightColumn;
+
+  </script>
+
+
+  <!-- Footer -->
+  <div class="container-fluid bg-dark text-white text-center py-3 mt-5">
+    &copy; 2025 All Rights Reserved | Ellyana Ellam | Syaza Nurbatrisya | Syasya Badrina
+  </div>
+
+</body>
+</html>
